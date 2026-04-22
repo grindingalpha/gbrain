@@ -12,8 +12,10 @@ import { anthropic } from './anthropic.ts';
 import { ollama } from './ollama.ts';
 import { voyage } from './voyage.ts';
 import { litellmProxy } from './litellm-proxy.ts';
+import { xai } from './xai.ts';
+import { openrouter } from './openrouter.ts';
 
-const ALL: Recipe[] = [openai, google, anthropic, ollama, voyage, litellmProxy];
+const ALL: Recipe[] = [openai, google, anthropic, ollama, voyage, litellmProxy, xai, openrouter];
 
 /** Map from `provider:id` key to recipe. */
 export const RECIPES: Map<string, Recipe> = new Map(ALL.map(r => [r.id, r]));
